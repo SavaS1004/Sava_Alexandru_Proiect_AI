@@ -1,0 +1,248 @@
+# Generated images (regenerate with script)
+Py/Images/*.png
+Py/Images/*.jpg
+!Py/Images/.gitkeep
+
+.venv/
+venv/
+env/
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+
+# Translations
+*.mo
+*.pot
+
+# Django stuff:
+*.log
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
+
+# Flask stuff:
+instance/
+.webassets-cache
+
+# Scrapy stuff:
+.scrapy
+
+# Sphinx documentation
+docs/_build/
+
+# PyBuilder
+target/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# IPython
+profile_default/
+ipython_config.py
+
+# pyenv
+.python-version
+
+# pipenv
+Pipfile.lock
+
+# PEP 582
+__pypackages__/
+
+# Celery stuff
+celerybeat-schedule
+celerybeat.pid
+
+# SageMath parsed files
+*.sage.py
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Spyder project settings
+.spyderproject
+.spyproject
+
+# Rope project settings
+.ropeproject
+
+# mkdocs documentation
+/site
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Pyre type checker
+.pyre/
+
+# ============================================================================
+# PROJECT SPECIFIC - Detectarea Fraudelor Financiare
+# ============================================================================
+
+# Dataset - TOO LARGE (~120MB)
+Data/creditcard.csv
+Data/*.csv
+!Data/.gitkeep
+
+# Trained Models - Large files
+Saved_models/scaler.pkl
+Saved_models/all_models.pkl
+Saved_models/metrics.pkl
+Saved_models/*.pkl
+!Saved_models/.gitkeep
+
+# Generated Images
+Images/*.png
+Images/*.jpg
+Images/*.jpeg
+!Images/.gitkeep
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+*~
+
+# IDE settings
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+.DS_Store
+
+# OS specific
+Thumbs.db
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Virtual Environment
+.venv/
+venv/
+env/
+
+# Data science specific
+*.joblib
+*.pkl
+*.pickle
+*.h5
+*.hdf5
+*.npy
+*.npz
+
+# Jupyter notebooks (keep source, ignore checkpoints)
+.ipynb_checkpoints/
+
+# Streamlit cache
+.streamlit/
+streamlit_cache/
+
+# Local testing files
+test_*.py
+*_test.py
+test_data/
+
+# Output files from scripts
+output/
+results/
+temp/
+tmp/
+
+# Credentials and secrets (IMPORTANT!)
+.env.local
+.env.*.local
+secrets.json
+config_local.py
+credentials.json
+
+# Large media files
+*.mp4
+*.avi
+*.mov
+*.wav
+*.mp3
+
+# Build artifacts
+*.whl
+dist/
+build/
+
+# Docker
+docker-compose.override.yml
+
+# Node modules (if frontend)
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Package lock files (optional)
+# package-lock.json
+# yarn.lock
+
+# Mac OS
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+
+# Windows
+Thumbs.db
+ehthumbs.db
